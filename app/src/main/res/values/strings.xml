@@ -1,0 +1,1011 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="active_member">Membru activ</string>
+    <string name="workouts">Antrenamente</string>
+    <string name="streak">Serie</string>
+    <string name="minutes">Minute</string>
+    <string name="fitness_settings">Setări fitness</string>
+    <string name="fitness_goals">Obiective fitness</string>
+    <string name="set_your_targets">Setează-ți obiectivele</string>
+    <string name="fitness_profile">Profil fitness</string>
+    <string name="age_height_weight">Vârstă, înălțime, greutate</string>
+    <string name="workout_frequency">Frecvența antrenamentelor</string>
+    <string name="days_per_week">Zile pe săptămână</string>
+    <string name="equipment">Echipament</string>
+    <string name="available_gear">Echipament disponibil</string>
+    <string name="change_language">Schimbă limba</string>
+    <string name="sign_out">Deconectare</string>
+    <string name="sign_out_confirm">Sigur dorești să te deconectezi?</string>
+    <string name="cancel">Anulare</string>
+    <string name="choose_language">Alege limba</string>
+    <string name="english">English</string>
+    <string name="romanian">Română</string>
+    <string name="exercise">Exercițiu</string>
+    <string name="exercise_details_subtitle">Detalii despre exercițiu, tehnică și recomandări</string>
+
+
+
+    <string name="barbell_bench_press_instructions">Stai întins pe bancă, ține picioarele bine sprijinite, coboară bara controlat spre partea de mijloc a pieptului, apoi împinge în sus.</string>
+    <string name="incline_dumbbell_press_instructions">Setează banca în poziție înclinată, ține pieptul sus, coboară ganterele lent, apoi împinge-le înapoi în sus.</string>
+    <string name="dips_chest_focus_instructions">Înclină-te ușor înainte, controlează mișcarea și împinge înapoi fără balans.</string>
+    <string name="cable_fly_instructions">Păstrează o ușoară flexie în coate, adu mânerele împreună în fața pieptului și contractă la final.</string>
+
+    <string name="exercise_default_instructions">Aici poți adăuga instrucțiuni complete, serii, repetări, tempo, greșeli frecvente și ulterior chiar un videoclip.</string>
+    <string name="lose_weight">Slăbește</string>
+    <string name="build_muscle">Crește masa musculară</string>
+    <string name="maintain_fitness">Menține forma fizică</string>
+    <string name="get_stronger">Devino mai puternic</string>
+
+    <string name="female">Femeie</string>
+    <string name="male">Bărbat</string>
+    <string name="dashboard">Panou principal</string>
+
+    <string name="quote_1">Succesul începe cu autodisciplină.</string>
+    <string name="quote_2">Consistența bate intensitatea.</string>
+    <string name="quote_3">Împinge-te puțin mai mult astăzi.</string>
+    <string name="quote_4">Obiceiurile puternice creează rezultate puternice.</string>
+    <string name="quote_5">Corpul tău realizează ceea ce mintea ta crede.</string>
+
+    <string name="today_format">ASTĂZI – %1$s</string>
+
+    <string name="workout_duration">1×30-45 minute</string>
+    <string name="barbell_bench_press">Împins la piept cu bara</string>
+    <string name="incline_dumbbell_press">Împins înclinat cu gantere</string>
+    <string name="dips_chest_focus">Dips (accent pe piept)</string>
+    <string name="cable_fly">Fluturări la cablu</string>
+
+
+    <string name="days_1_2">1-2 zile / săptămână</string>
+    <string name="days_3_4">3-4 zile / săptămână</string>
+    <string name="days_5_6">5-6 zile / săptămână</string>
+    <string name="everyday">În fiecare zi</string>
+
+
+    <string name="no_equipment">Fără echipament</string>
+    <string name="dumbbells">Gantere</string>
+    <string name="barbell">Bară</string>
+    <string name="resistance_bands">Benzi elastice</string>
+    <string name="gym_machines">Aparate de sală</string>
+    <string name="full_gym">Sală completă</string>
+
+
+    <string name="years_short">ani</string>
+    <string name="cm">cm</string>
+    <string name="kg">kg</string>
+
+    <string name="arms">Brațe</string>
+    <string name="core">Abdomen</string>
+
+    <string name="chest_title">Antrenament Piept</string>
+    <string name="chest_subtitle">Pectoralii — Forță &amp; Masă</string>
+    <string name="back_title">Antrenament Spate</string>
+
+    <string name="legs_title">Antrenament Picioare</string>
+
+    <string name="shoulders_title">Antrenament Umeri</string>
+
+    <string name="arms_title">Antrenament Brațe</string>
+    <string name="arms_subtitle">Dezvoltă bicepșii și tricepșii prin volum de calitate.</string>
+    <string name="core_title">Control Abdomen</string>
+    <string name="core_subtitle">Întărește abdomenul și oblicii pentru o postură, stabilitate și putere mai bune.</string>
+
+    <string name="beginner">Începător</string>
+    <string name="intermediate">Intermediar</string>
+    <string name="hard">Greu</string>
+
+    <string name="minutes_45">45 min</string>
+    <string name="minutes_50">50 min</string>
+    <string name="minutes_55">55 min</string>
+    <string name="minutes_40">40 min</string>
+    <string name="minutes_35">35 min</string>
+    <string name="minutes_25">25 min</string>
+
+    <string name="exercise_count">%1$d exerciții</string>
+
+    <string name="front_delts">Deltoizi anteriori</string>
+    <string name="upper_chest">Piept superior</string>
+    <string name="lower_chest">Piept inferior</string>
+    <string name="chest_muscle">Piept</string>
+    <string name="lats">Dorsali</string>
+    <string name="upper_back">Spate superior</string>
+
+    <string name="mid_back">Spate median</string>
+    <string name="rear_delts">Deltoizi posteriori</string>
+    <string name="quads">Cvadricepși</string>
+    <string name="glutes">Fesieri</string>
+    <string name="hamstrings">Bicepși femurali</string>
+    <string name="shoulders_muscle">Umeri</string>
+    <string name="side_delts">Deltoizi laterali</string>
+    <string name="forearms">Antebrațe</string>
+    <string name="abs">Abdomen</string>
+    <string name="hip_flexors">Flexori ai șoldului</string>
+    <string name="obliques">Oblici</string>
+    <string name="core_muscle">Core</string>
+
+
+    <string name="ex_cable_chest_flye">Fluturări la cablu pentru piept</string>
+    <string name="ex_cable_chest_flye_desc">Stai între cabluri la nivelul umerilor. Apropie mâinile în fața pieptului cu coatele ușor flexate.</string>
+    <string name="ex_cable_chest_flye_tip">Concentrează-te pe contracția pieptului la final. Menține o ușoară înclinare în față.</string>
+
+    <string name="ex_decline_push_up">Flotări declinate</string>
+    <string name="ex_decline_push_up_desc">Așază picioarele pe o suprafață ridicată. Execută flotarea concentrându-te pe pieptul inferior.</string>
+    <string name="ex_decline_push_up_tip">Menține abdomenul încordat. Coboară lent pentru o întindere mai bună.</string>
+
+    <string name="ex_pull_up">Tracțiuni</string>
+    <string name="ex_pull_up_desc">Atârnă de bară și ridică pieptul spre ea controlat.</string>
+    <string name="ex_pull_up_tip">Trage coatele în jos, nu în spate. Evită balansul.</string>
+
+    <string name="ex_barbell_row">Ramat cu bară</string>
+    <string name="ex_barbell_row_desc">Apleacă-te din șold și trage bara spre partea inferioară a pieptului.</string>
+    <string name="ex_barbell_row_tip">Ține trunchiul stabil și apropie omoplații.</string>
+
+    <string name="ex_lat_pulldown">Tracțiuni la helcometru</string>
+    <string name="ex_lat_pulldown_desc">Trage bara spre partea superioară a pieptului cu mișcare controlată.</string>
+    <string name="ex_lat_pulldown_tip">Nu te apleca prea mult pe spate. Controlează faza negativă.</string>
+
+    <string name="ex_seated_cable_row">Ramat la cablu din șezut</string>
+    <string name="ex_seated_cable_row_desc">Trage mânerul spre trunchi menținând pieptul sus.</string>
+    <string name="ex_seated_cable_row_tip">Fă o pauză și contractă spatele la finalul fiecărei repetări.</string>
+
+    <string name="ex_barbell_squat">Genuflexiuni cu bară</string>
+    <string name="ex_barbell_squat_desc">Coboară până când coapsele sunt cel puțin paralele, apoi revino în picioare.</string>
+    <string name="ex_barbell_squat_tip">Ține pieptul sus și genunchii în direcția vârfurilor.</string>
+
+    <string name="ex_romanian_deadlift">Îndreptări românești</string>
+    <string name="ex_romanian_deadlift_desc">Flexează-te din șolduri păstrând spatele neutru și bara aproape de picioare.</string>
+    <string name="ex_romanian_deadlift_tip">Simte întinderea în bicepșii femurali, fără să rotunjești spatele.</string>
+
+    <string name="ex_walking_lunges">Fandări în mers</string>
+    <string name="ex_walking_lunges_desc">Pășește înainte în fiecare fandare în mod controlat.</string>
+    <string name="ex_walking_lunges_tip">Împinge din călcâiul piciorului din față.</string>
+
+    <string name="ex_leg_press">Presă pentru picioare</string>
+    <string name="ex_leg_press_desc">Împinge platforma menținând zona lombară stabilă.</string>
+    <string name="ex_leg_press_tip">Nu bloca genunchii sus.</string>
+
+    <string name="ex_overhead_press">Împins deasupra capului</string>
+    <string name="ex_overhead_press_desc">Împinge greutatea deasupra capului pe o linie dreaptă.</string>
+    <string name="ex_overhead_press_tip">Încordează abdomenul și evită arcuirea lombară.</string>
+
+    <string name="ex_lateral_raise">Ridicări laterale</string>
+    <string name="ex_lateral_raise_desc">Ridică ganterele până la nivelul umerilor cu coatele ușor flexate.</string>
+    <string name="ex_lateral_raise_tip">Condu mișcarea din coate, nu din palme.</string>
+
+    <string name="ex_rear_delt_fly">Fluturări pentru deltoizi posteriori</string>
+    <string name="ex_rear_delt_fly_desc">Deschide brațele larg din poziție aplecată.</string>
+    <string name="ex_rear_delt_fly_tip">Ține gâtul relaxat și contractă deltoizii posteriori.</string>
+
+    <string name="ex_arnold_press">Împins Arnold</string>
+    <string name="ex_arnold_press_desc">Rotește palmele în timp ce împingi în sus.</string>
+    <string name="ex_arnold_press_tip">Controlează atât împinsul, cât și rotația.</string>
+
+    <string name="ex_barbell_curl">Flexii cu bară</string>
+    <string name="ex_barbell_curl_desc">Ridică bara menținând coatele fixe lângă corp.</string>
+    <string name="ex_barbell_curl_tip">Nu balansa corpul.</string>
+
+    <string name="ex_hammer_curl">Flexii hammer</string>
+    <string name="ex_hammer_curl_desc">Ridică ganterele cu priză neutră.</string>
+    <string name="ex_hammer_curl_tip">Controlează coborârea.</string>
+
+    <string name="ex_tricep_pushdown">Extensii triceps la scripete</string>
+    <string name="ex_tricep_pushdown_desc">Împinge mânerul în jos până când brațele sunt complet întinse.</string>
+    <string name="ex_tricep_pushdown_tip">Ține coatele aproape de corp.</string>
+
+    <string name="ex_overhead_tricep_extension">Extensii triceps deasupra capului</string>
+    <string name="ex_overhead_tricep_extension_desc">Întinde greutatea deasupra capului menținând coatele stabile.</string>
+    <string name="ex_overhead_tricep_extension_tip">Evită deschiderea excesivă a coatelor.</string>
+
+    <string name="ex_plank">Planșă</string>
+    <string name="ex_plank_desc">Menține corpul drept pe antebrațe și vârfuri.</string>
+    <string name="ex_plank_tip">Încordează fesierii și abdomenul.</string>
+
+    <string name="ex_hanging_knee_raise">Ridicări de genunchi la bară</string>
+    <string name="ex_hanging_knee_raise_desc">Ridică genunchii spre piept controlat.</string>
+    <string name="ex_hanging_knee_raise_tip">Evită balansul.</string>
+
+    <string name="ex_cable_crunch">Crunch la cablu</string>
+    <string name="ex_cable_crunch_desc">Rulează coloana în jos, nu trage doar din brațe.</string>
+    <string name="ex_cable_crunch_tip">Expiră la finalul mișcării.</string>
+    <!-- WORKOUT PLAYER -->
+
+    <string name="workout_title">ANTRENAMENT</string>
+    <string name="exercise_progress">Exercițiul %1$d / %2$d</string>
+    <string name="elapsed">Timp</string>
+
+    <!-- BUTTONS -->
+    <string name="btn_complete_set">✔ Set complet → Pauză</string>
+    <string name="btn_prev">⏮ Înapoi</string>
+    <string name="btn_next">Următor ⏭</string>
+    <string name="btn_play">▶</string>
+    <string name="btn_pause">⏸</string>
+
+    <!-- LABELS -->
+    <string name="sets_label">DIN %1$d SETURI</string>
+    <string name="reps_label">REPETĂRI</string>
+    <string name="rest_label">PAUZĂ</string>
+    <string name="instructions_title">INSTRUCȚIUNI</string>
+
+    <!-- WORKOUT COMPLETE -->
+    <string name="workout_complete">Antrenament finalizat 🎉</string>
+
+    <!-- EXERCISES -->
+    <string name="ex_barbell_bench_press">Împins la piept cu bară</string>
+    <string name="ex_incline_dumbbell_press">Împins înclinat cu gantere</string>
+
+    <!-- INSTRUCTIONS -->
+    <string name="ex_barbell_bench_press_desc">
+        Întinde-te pe bancă. Coboară bara spre piept apoi împinge în sus.
+    </string>
+
+    <string name="ex_incline_dumbbell_press_desc">
+        Împinge ganterele în sus din poziție înclinată.
+    </string>
+
+    <!-- TIPS -->
+    <string name="ex_barbell_bench_press_tip">
+        💡 Ține omoplații retrași.
+    </string>
+
+    <string name="ex_incline_dumbbell_press_tip">
+        💡 Nu bloca coatele.
+    </string>
+    <string name="ex_russian_twist">Russian Twist</string>
+    <string name="ex_russian_twist_desc">Rotește trunchiul stânga-dreapta controlat.</string>
+    <string name="ex_russian_twist_tip">Mișcă din trunchi, nu doar din brațe.</string>
+    <string name="freq_2_days">2 zile/săptămână</string>
+    <string name="freq_3_days">3 zile/săptămână</string>
+    <string name="freq_4_days">4 zile/săptămână</string>
+    <string name="freq_5_days">5 zile/săptămână</string>
+    <string name="freq_6_days">6 zile/săptămână</string>
+    <string name="login_title">Bine ai revenit</string>
+    <string name="login_subtitle">Autentifică-te pentru a continua parcursul tău fitness</string>
+    <string name="register_title">Creează cont</string>
+    <string name="register_subtitle">Începe parcursul tău fitness inteligent</string>
+    <string name="full_name">Nume complet</string>
+    <string name="email">Email</string>
+    <string name="password">Parolă</string>
+    <string name="create_password">Creează parola</string>
+    <string name="confirm_password">Rescrie parola</string>
+    <string name="login_button">Autentificare</string>
+    <string name="register_button">Înregistrare</string>
+    <string name="forgot_password">Ai uitat parola?</string>
+    <string name="go_to_register">Nu ai cont? Înregistrează-te</string>
+    <string name="go_to_login">Ai deja cont? Autentifică-te</string>
+    <string name="complete_all_required_fields">Completează toate câmpurile obligatorii</string>
+    <string name="email_required">Introdu adresa de email</string>
+    <string name="password_required">Introdu parola</string>
+    <string name="invalid_email">Introdu o adresă de email validă</string>
+    <string name="password_min_length">Parola trebuie să aibă cel puțin 6 caractere</string>
+    <string name="passwords_do_not_match">Parolele nu coincid</string>
+    <string name="user_not_found">Utilizatorul nu a fost găsit</string>
+    <string name="user_id_not_found">ID-ul utilizatorului nu a fost găsit</string>
+    <string name="login_successful">Autentificare reușită</string>
+    <string name="login_failed">Autentificarea a eșuat. Verifică datele și încearcă din nou.</string>
+    <string name="login_error_user_not_found">Nu există niciun cont pentru acest email</string>
+    <string name="login_error_invalid_credentials">Emailul sau parola este incorectă</string>
+    <string name="register_successful">Cont creat cu succes</string>
+    <string name="register_failed">Înregistrarea a eșuat. Încearcă din nou.</string>
+    <string name="register_error_email_exists">Există deja un cont cu acest email</string>
+    <string name="save_user_failed">Nu am putut salva profilul utilizatorului</string>
+    <string name="reset_password_title">Resetare parolă</string>
+    <string name="reset_password_message">Introdu emailul contului tău și îți vom trimite un link pentru resetarea parolei.</string>
+    <string name="send_reset_email">Trimite email</string>
+    <string name="reset_email_sent">Emailul pentru resetarea parolei a fost trimis</string>
+    <string name="reset_email_failed">Nu am putut trimite emailul de resetare. Încearcă din nou.</string>
+    <string name="complete_all_fields">Completează toate câmpurile</string>
+    <string name="enter_valid_numeric_values">Introdu valori numerice valide</string>
+    <string name="user_not_logged_in">Utilizatorul nu este autentificat</string>
+    <string name="profile_saved">Profil salvat</string>
+    <string name="profile_saved_after_delay">Profil salvat. Raspunsul de la server a venit mai lent.</string>
+    <string name="save_failed">Salvarea a eșuat</string>
+    <string name="save_profile_button">Salvează profilul</string>
+    <string name="saving_profile">Se salvează...</string>
+    <string name="save_profile_timeout">Salvarea durează prea mult. Verifică internetul și încearcă din nou.</string>
+    <string name="profile_check_failed">Nu am putut verifica profilul. Completează profilul pentru a continua.</string>
+    <string name="age_years_format">%1$s ani</string>
+    <string name="sign_out_successful">Te-ai deconectat cu succes</string>
+    <string name="profile_initial_placeholder">P</string>
+    <string name="profile_name_placeholder">Potinga Loredana</string>
+    <string name="profile_email_placeholder">loredana.pg03@gmail.com</string>
+    <string name="stats">Statistici</string>
+    <string name="default_user">Utilizator</string>
+    <string name="user_statistics_format">Statisticile lui %1$s</string>
+    <string name="your_statistics">Statisticile tale</string>
+    <string name="weight_progress_format">Progres greutate: %1$.1f kg → %2$.1f kg</string>
+    <string name="weight_progress_sample">Progres greutate: 71.2 kg → 70.0 kg</string>
+    <string name="average_daily_steps">Pași medii zilnici: 7.120</string>
+    <string name="completed_workouts_this_week">Antrenamente finalizate săptămâna aceasta: 4</string>
+    <string name="active_streak">Serie activă: 5 zile consecutive</string>
+    <string name="average_daily_steps_format">Pași medii zilnici: %1$,d</string>
+    <string name="completed_workouts_this_week_format">Antrenamente finalizate săptămâna aceasta: %1$d</string>
+    <string name="active_streak_format">Serie activă: %1$d zile consecutive</string>
+    <string name="stats_summary_default">Menții un ritm bun. Păstrează consecvența și continuă să construiești obiceiuri sănătoase.</string>
+    <string name="stats_summary_weight_loss">Activitatea recentă susține obiectivul tău de slăbire. Consecvența în mișcarea zilnică și antrenamentele scurte te vor ajuta să progresezi.</string>
+    <string name="stats_summary_muscle_gain">Rutina ta actuală arată consecvență bună. Concentrează-te pe antrenamente progresive și recuperare pentru creșterea masei musculare.</string>
+    <string name="stats_summary_maintenance">Menții un nivel echilibrat de activitate. Păstrarea acestui ritm este ideală pentru obiectivul tău.</string>
+    <string name="stats_summary_progress">Faci progres. Continuă să fii activ și să urmezi rutina personalizată.</string>
+    <string name="stats_dynamic_steps_high">Media ta de pași este foarte bună în ultima săptămână. Menții un nivel excelent de mișcare zilnică.</string>
+    <string name="stats_dynamic_steps_mid">Ai o bază bună de activitate zilnică. Încă puțină consecvență te poate duce la un ritm și mai puternic.</string>
+    <string name="stats_dynamic_workouts_good">Antrenamentele finalizate săptămâna aceasta arată un ritm bun. Continuă să construiești pe această consistență.</string>
+    <string name="stats_dynamic_steps_low">Activitatea zilnică este încă redusă. O plimbare suplimentară sau un antrenament scurt te poate ajuta să urci media.</string>
+    <string name="rest_seconds_format">%1$ds</string>
+    <string name="form_tip_format">💡 %1$s</string>
+    <string name="camera_permission_denied">Permisiunea pentru cameră a fost refuzată</string>
+    <string name="camera_start_error">Eroare la pornirea camerei</string>
+    <string name="enter_frame_fully">Intră complet în cadru</string>
+    <string name="knee_angle_empty">Unghi genunchi: -</string>
+    <string name="squat_lower">Coboară mai jos</string>
+    <string name="good_execution">Execuție bună</string>
+    <string name="keep_back_straight">Ține spatele mai drept</string>
+    <string name="continue_movement">Continuă</string>
+    <string name="pose_angles_format">Unghi genunchi: %1$d° | Spate: %2$d°</string>
+    <string name="quoted_text_format">\"%1$s\"</string>
+    <!-- MUSCLES -->
+
+    <string name="muscle_back">Spate</string>
+    <string name="muscle_shoulders">Umeri</string>
+    <string name="muscle_biceps">Biceps</string>
+
+    <string name="muscle_legs">Picioare</string>
+    <string name="muscle_abs">Abdomen</string>
+
+    <!-- ================= CHEST ================= -->
+
+    <string name="chest_intro">Pieptul este un grup muscular esențial al părții superioare.</string>
+    <string name="chest_what_it_does">Responsabil pentru mișcările de împingere.</string>
+    <string name="chest_why_it_matters">Îmbunătățește forța și aspectul fizic.</string>
+
+    <string name="chest_tip_1">Începe cu flotări</string>
+    <string name="chest_tip_2">Controlează greutatea</string>
+    <string name="chest_tip_3">Folosește unghiuri înclinate</string>
+    <string name="chest_tip_4">Ține umerii retrași</string>
+
+    <string name="chest_mistake_1">Coate prea depărtate</string>
+    <string name="chest_mistake_2">Lovirea barei de piept</string>
+    <string name="chest_mistake_3">Ignorarea părții superioare</string>
+    <string name="chest_mistake_4">Fără întindere completă</string>
+
+    <!-- ================= BACK ================= -->
+    <string name="back_subtitle">Lățime &amp; Grosime</string>
+    <string name="back_intro">Spatele este unul dintre cele mai mari grupuri musculare.</string>
+    <string name="back_what_it_does">Responsabil pentru tracțiuni și postură.</string>
+    <string name="back_why_it_matters">Creează forma în V și forță.</string>
+
+    <string name="back_tip_1">Conectează mintea cu mușchiul</string>
+    <string name="back_tip_2">Trage cu coatele</string>
+    <string name="back_tip_3">Controlează faza negativă</string>
+    <string name="back_tip_4">Execută mișcarea complet</string>
+
+    <string name="back_mistake_1">Folosirea impulsului</string>
+    <string name="back_mistake_2">Fără contracție</string>
+    <string name="back_mistake_3">Mișcare incompletă</string>
+    <string name="back_mistake_4">Greutate prea mare</string>
+
+    <!-- ================= SHOULDERS ================= -->
+    <string name="shoulders_subtitle">Umeri 3D</string>
+    <string name="shoulders_intro">Umerii definesc forma corpului superior.</string>
+    <string name="shoulders_what_it_does">Ridică și rotesc brațele.</string>
+    <string name="shoulders_why_it_matters">Oferă lățime și estetică.</string>
+
+    <string name="shoulders_tip_1">Antrenează toate capetele</string>
+    <string name="shoulders_tip_2">Folosește greutăți moderate</string>
+    <string name="shoulders_tip_3">Concentrează-te pe formă</string>
+    <string name="shoulders_tip_4">Controlează repetările</string>
+
+    <string name="shoulders_mistake_1">Balansarea greutăților</string>
+    <string name="shoulders_mistake_2">Ignorarea umerilor posteriori</string>
+    <string name="shoulders_mistake_3">Greutăți prea mari</string>
+    <string name="shoulders_mistake_4">Postură incorectă</string>
+
+    <!-- ================= BICEPS ================= -->
+    <string name="biceps_subtitle">Formă &amp; Vârf</string>
+    <string name="biceps_intro">Bicepsul este esențial pentru estetica brațelor.</string>
+    <string name="biceps_what_it_does">Flexează cotul.</string>
+    <string name="biceps_why_it_matters">Crește volumul brațelor.</string>
+
+    <string name="biceps_tip_1">Execută lent repetările</string>
+    <string name="biceps_tip_2">Contractă complet</string>
+    <string name="biceps_tip_3">Evită balansul</string>
+    <string name="biceps_tip_4">Variează prizele</string>
+
+    <string name="biceps_mistake_1">Folosirea impulsului</string>
+    <string name="biceps_mistake_2">Repetări incomplete</string>
+    <string name="biceps_mistake_3">Greutate prea mare</string>
+    <string name="biceps_mistake_4">Formă incorectă</string>
+
+    <!-- ================= TRICEPS ================= -->
+    <string name="triceps_subtitle">Forța brațului</string>
+    <string name="triceps_intro">Tricepsul reprezintă majoritatea masei brațului.</string>
+    <string name="triceps_what_it_does">Extinde cotul.</string>
+    <string name="triceps_why_it_matters">Important pentru împingeri.</string>
+
+    <string name="triceps_tip_1">Controlează mișcarea</string>
+    <string name="triceps_tip_2">Extensie completă</string>
+    <string name="triceps_tip_3">Ține coatele fixe</string>
+    <string name="triceps_tip_4">Folosește cabluri</string>
+
+    <string name="triceps_mistake_1">Mișcarea coatelor</string>
+    <string name="triceps_mistake_2">Repetări parțiale</string>
+    <string name="triceps_mistake_3">Greutate prea mare</string>
+    <string name="triceps_mistake_4">Control slab</string>
+
+    <!-- ================= LEGS ================= -->
+    <string name="legs_subtitle">Forță &amp; Fundament</string>
+    <string name="legs_intro">Picioarele sunt baza corpului.</string>
+    <string name="legs_what_it_does">Susțin mișcarea și puterea.</string>
+    <string name="legs_why_it_matters">Construiesc forță și echilibru.</string>
+
+    <string name="legs_tip_1">Coboară suficient</string>
+    <string name="legs_tip_2">Controlează mișcarea</string>
+    <string name="legs_tip_3">Antrenează constant</string>
+    <string name="legs_tip_4">Folosește amplitudine completă</string>
+
+    <string name="legs_mistake_1">Genuflexiuni superficiale</string>
+    <string name="legs_mistake_2">Genunchi în interior</string>
+    <string name="legs_mistake_3">Greutate prea mare</string>
+    <string name="legs_mistake_4">Formă incorectă</string>
+
+    <!-- ================= ABS ================= -->
+    <string name="abs_subtitle">Stabilitate Core</string>
+    <string name="abs_intro">Mușchii core stabilizează corpul.</string>
+    <string name="abs_what_it_does">Susțin postura și echilibrul.</string>
+    <string name="abs_why_it_matters">Previne accidentările și crește forța.</string>
+
+    <string name="abs_tip_1">Activează core-ul</string>
+    <string name="abs_tip_2">Execută lent</string>
+    <string name="abs_tip_3">Respiră corect</string>
+    <string name="abs_tip_4">Fii constant</string>
+
+    <string name="abs_mistake_1">Folosirea impulsului</string>
+    <string name="abs_mistake_2">Ținerea respirației</string>
+    <string name="abs_mistake_3">Postură greșită</string>
+    <string name="abs_mistake_4">Grăbirea repetărilor</string>
+
+    <!-- ================= WORKOUTS ================= -->
+    <string name="workout_chest_power_blast">Explozie piept</string>
+    <string name="workout_chest_power_blast_meta">45 min • Intermediar</string>
+
+    <string name="workout_upper_chest_focus">Focus piept superior</string>
+    <string name="workout_upper_chest_focus_meta">40 min • Începător</string>
+
+    <string name="workout_chest_pump_burnout">Ardere intensă piept</string>
+    <string name="workout_chest_pump_burnout_meta">30 min • Avansat</string>
+
+        <string name="ex_dips_chest_focus">Dips (focus pe piept)</string>
+
+        <string name="ex_pull_ups">Tracțiuni</string>
+
+        <string name="workout_back_width_builder">Lățime pentru spate</string>
+        <string name="workout_back_width_builder_meta">50 min • 5 exerciții • Intermediar</string>
+        <string name="workout_lat_focus_session">Focus pe dorsali</string>
+        <string name="workout_lat_focus_session_meta">35 min • 4 exerciții • Începător</string>
+        <string name="workout_thick_back_strength">Forță și grosime spate</string>
+        <string name="workout_thick_back_strength_meta">55 min • 5 exerciții • Avansat</string>
+
+        <string name="workout_shoulder_builder">Construire umeri</string>
+        <string name="workout_shoulder_builder_meta">42 min • 4 exerciții • Intermediar</string>
+        <string name="workout_round_delts_basics">Bazele deltoizilor rotunzi</string>
+        <string name="workout_round_delts_basics_meta">30 min • 3 exerciții • Începător</string>
+        <string name="workout_3d_shoulder_attack">Atac umeri 3D</string>
+        <string name="workout_3d_shoulder_attack_meta">48 min • 5 exerciții • Avansat</string>
+
+        <string name="ex_incline_dumbbell_curl">Flexii înclinate cu gantere</string>
+        <string name="ex_cable_curl">Flexii la cablu</string>
+
+        <string name="workout_biceps_peak_session">Sesiune vârf biceps</string>
+        <string name="workout_biceps_peak_session_meta">28 min • 3 exerciții • Începător</string>
+        <string name="workout_arm_pump_builder">Pompare pentru brațe</string>
+        <string name="workout_arm_pump_builder_meta">36 min • 4 exerciții • Intermediar</string>
+        <string name="workout_biceps_burn_set">Set intens pentru biceps</string>
+        <string name="workout_biceps_burn_set_meta">25 min • 3 exerciții • Avansat</string>
+
+        <string name="ex_triceps_pushdown">Extensii triceps la scripete</string>
+        <string name="ex_overhead_dumbbell_extension">Extensii cu ganteră deasupra capului</string>
+        <string name="ex_close_grip_bench_press">Împins la piept cu priză îngustă</string>
+        <string name="ex_skull_crushers">Skull Crushers</string>
+
+        <string name="workout_triceps_power">Putere pentru triceps</string>
+        <string name="workout_triceps_power_meta">30 min • 3 exerciții • Începător</string>
+        <string name="workout_pressing_support_arms">Brațe pentru mișcări de împingere</string>
+        <string name="workout_pressing_support_arms_meta">38 min • 4 exerciții • Intermediar</string>
+        <string name="workout_big_arms_finish">Final pentru brațe mari</string>
+        <string name="workout_big_arms_finish_meta">34 min • 4 exerciții • Avansat</string>
+
+        <string name="workout_leg_day_foundation">Baza zilei de picioare</string>
+        <string name="workout_leg_day_foundation_meta">45 min • 4 exerciții • Începător</string>
+        <string name="workout_glutes_quads_focus">Focus pe fesieri și cvadricepși</string>
+        <string name="workout_glutes_quads_focus_meta">50 min • 5 exerciții • Intermediar</string>
+        <string name="workout_lower_body_destroyer">Distrugător pentru partea inferioară</string>
+        <string name="workout_lower_body_destroyer_meta">60 min • 6 exerciții • Avansat</string>
+
+        <string name="ex_hanging_leg_raise">Ridicări de picioare din atârnat</string>
+
+        <string name="workout_core_basics">Bazele core-ului</string>
+        <string name="workout_core_basics_meta">20 min • 3 exerciții • Începător</string>
+        <string name="workout_abs_definition">Definire abdomen</string>
+        <string name="workout_abs_definition_meta">25 min • 4 exerciții • Intermediar</string>
+        <string name="workout_strong_core_circuit">Circuit core puternic</string>
+        <string name="workout_strong_core_circuit_meta">30 min • 5 exerciții • Avansat</string>
+        <string-array name="gender_options">
+            <item>Masculin</item>
+            <item>Feminin</item>
+        </string-array>
+        <string-array name="goal_options">
+            <item>Slăbire</item>
+            <item>Menținere</item>
+            <item>Masă musculară</item>
+        </string-array>
+        <string-array name="activity_options">
+            <item>Începător</item>
+            <item>Mediu</item>
+            <item>Avansat</item>
+        </string-array>
+
+
+
+
+        <string name="today_workout">Antrenamentul de azi</string>
+        <string name="personalized_for_goal">Personalizat pentru %1$s</string>
+        <string name="simple_starter_routine">Rutina simplă pentru început</string>
+        <string name="workout_marked_completed">Antrenamentul a fost marcat ca finalizat</string>
+
+        <string name="exercise_brisk_walking">Mers alert • Cardio • 20 min • Ușor</string>
+        <string name="exercise_jumping_jacks">Jumping Jacks • Acasă • 3 seturi • Ușor</string>
+        <string name="exercise_bodyweight_squats">Genuflexiuni cu greutatea corpului • Forță • 3 seturi • Ușor</string>
+
+        <string name="exercise_jogging">Alergare ușoară • Cardio • 25 min • Mediu</string>
+        <string name="exercise_mountain_climbers">Mountain Climbers • Acasă • 4 seturi • Mediu</string>
+        <string name="exercise_lunges">Fandări • Forță • 4 seturi • Mediu</string>
+
+        <string name="exercise_deadlifts">Îndreptări • Sală • 4 seturi • Greu</string>
+        <string name="exercise_bench_press">Împins la piept • Sală • 4 seturi • Greu</string>
+        <string name="exercise_pull_ups">Tracțiuni • Forță • 4 seturi • Mediu</string>
+
+        <string name="exercise_fast_walk">Mers rapid • Cardio • 15 min • Ușor</string>
+        <string name="exercise_push_ups">Flotări • Acasă • 3 seturi • Mediu</string>
+        <string name="exercise_plank">Planșă • Core • 3 runde • Mediu</string>
+
+        <string name="exercise_walking">Mers • Cardio • 15 min • Ușor</string>
+        <string name="exercise_stretching">Stretching • Mobilitate • 10 min • Ușor</string>
+        <string name="exercise_squats">Genuflexiuni • Acasă • 3 seturi • Ușor</string>
+
+        <string name="workout_plans">Planuri de antrenament</string>
+        <string name="smart_generator">Generator inteligent</string>
+        <string name="exercise_library">Bibliotecă exerciții</string>
+        <string name="muscle_guide">Ghid mușchi</string>
+
+
+
+<!-- WORKOUT -->
+<string name="workout_chest_title">Antrenament piept intens</string>
+<string name="workout_chest_subtitle">Exerciții compuse pentru dezvoltarea masei și forței pieptului.</string>
+<string name="difficulty_intermediate">Intermediar</string>
+
+<!-- MUSCLES -->
+
+
+<!-- EXERCISES -->
+<string name="ex_bench_press">Împins cu bara la piept</string>
+<string name="ex_incline_press">Împins cu gantere înclinat</string>
+<string name="ex_cable_fly">Fluturări la cablu</string>
+<string name="ex_decline_pushup">Flotări declinate</string>
+
+<!-- DESCRIPTIONS -->
+<string name="desc_bench_press">Stai întins pe bancă. Prinde bara puțin mai larg decât umerii. Coboară la piept și împinge exploziv.</string>
+<string name="tip_bench_press">Ține omoplații retrași. Picioarele pe sol. Controlează coborârea 2-3 secunde.</string>
+
+<string name="desc_incline_press">Setează banca la 30-45°. Ridică ganterele și apropie-le ușor sus.</string>
+<string name="tip_incline_press">Ține coatele la 45°. Nu bloca coatele sus.</string>
+
+<string name="desc_cable_fly">Stai între cabluri și apropie brațele în față cu coatele ușor îndoite.</string>
+<string name="tip_cable_fly">Concentrează-te pe contracția pieptului. Ține corpul ușor înclinat.</string>
+
+<string name="desc_decline_pushup">Pune picioarele pe o suprafață ridicată și execută flotări.</string>
+<string name="tip_decline_pushup">Ține abdomenul încordat și coboară lent.</string>
+
+        <string name="open_page_2">Aici se va deschide pagina 2</string>
+
+        <string name="muscle_chest">Piept</string>
+        <string name="muscle_triceps">Triceps</string>
+        <string name="muscle_front_delts">Deltoizi anteriori</string>
+        <string name="muscle_upper_chest">Piept superior</string>
+        <string name="muscle_lower_chest">Piept inferior</string>
+
+        <string name="exercise_barbell_bench_press">Împins cu bara la piept</string>
+        <string name="exercise_barbell_bench_press_desc">Stai întins pe bancă. Prinde bara puțin mai larg decât lățimea umerilor. Coboară bara spre mijlocul pieptului, apoi împinge exploziv în sus.</string>
+        <string name="exercise_barbell_bench_press_tip">Ține omoplații retrași. Picioarele lipite de podea. Controlează coborârea timp de 2-3 secunde.</string>
+
+        <string name="exercise_incline_dumbbell_press">Împins cu gantere la bancă înclinată</string>
+        <string name="exercise_incline_dumbbell_press_desc">Setează banca la 30-45°. Împinge ganterele de la nivelul pieptului în sus și ușor spre interior la final.</string>
+        <string name="exercise_incline_dumbbell_press_tip">Ține coatele la 45° față de trunchi. Evită blocarea coatelor sus.</string>
+
+        <string name="exercise_cable_chest_flye">Fluturări la cablu pentru piept</string>
+        <string name="exercise_cable_chest_flye_desc">Stai între cabluri la înălțimea umerilor. Apropie mâinile în fața pieptului cu coatele ușor îndoite.</string>
+        <string name="exercise_cable_chest_flye_tip">Concentrează-te pe contracția pieptului la finalul mișcării. Menține corpul ușor înclinat în față.</string>
+
+        <string name="exercise_decline_push_up">Flotări declinate</string>
+        <string name="exercise_decline_push_up_desc">Pune picioarele pe o suprafață ridicată. Execută flotarea concentrându-te pe implicarea părții inferioare a pieptului.</string>
+        <string name="exercise_decline_push_up_tip">Ține abdomenul încordat. Încetinește faza de coborâre pentru o întindere mai bună.</string>
+
+        <string name="exercise_sets_reps">%1$d seturi × %2$s</string>
+        <string name="exercise_rest_seconds">%1$ds pauză</string>
+        <string name="exercise_tip_format">💡 Sfat: %1$s</string>
+        <string name="exercise_sets_default">Începător: 3 seturi × 10-12 repetări\nMediu: 4 seturi × 8-10 repetări\nAvansat: 4-5 seturi × 6-10 repetări</string>
+        <string name="exercise_sets_strength_push">Începător: 3 seturi × 8-10 repetări\nMediu: 4 seturi × 6-8 repetări\nAvansat: 5 seturi × 4-6 repetări</string>
+        <string name="exercise_sets_hypertrophy_push">Începător: 3 seturi × 10-12 repetări\nMediu: 4 seturi × 8-10 repetări\nAvansat: 4 seturi × 8-12 repetări</string>
+        <string name="exercise_sets_bodyweight_push">Începător: 3 seturi × 6-8 repetări\nMediu: 4 seturi × 8-12 repetări\nAvansat: 4 seturi aproape de epuizare</string>
+        <string name="exercise_sets_isolation">Începător: 3 seturi × 12-15 repetări\nMediu: 4 seturi × 12-15 repetări\nAvansat: 4 seturi × 15-20 repetări</string>
+        <string name="exercise_sets_bodyweight_pull">Începător: 3 seturi asistate × 5-8 repetări\nMediu: 4 seturi × 6-10 repetări\nAvansat: 5 seturi × 8-12 repetări</string>
+        <string name="exercise_sets_strength_pull">Începător: 3 seturi × 8-10 repetări\nMediu: 4 seturi × 6-10 repetări\nAvansat: 5 seturi × 5-8 repetări</string>
+        <string name="exercise_sets_hypertrophy_pull">Începător: 3 seturi × 10-12 repetări\nMediu: 4 seturi × 8-12 repetări\nAvansat: 4-5 seturi × 10-12 repetări</string>
+        <string name="exercise_sets_arms">Începător: 3 seturi × 10-12 repetări\nMediu: 4 seturi × 8-12 repetări\nAvansat: 4 seturi × 10-15 repetări</string>
+        <string name="exercise_sets_strength_legs">Începător: 3 seturi × 8-10 repetări\nMediu: 4 seturi × 6-8 repetări\nAvansat: 5 seturi × 4-6 repetări</string>
+        <string name="exercise_sets_hypertrophy_legs">Începător: 3 seturi × 10-12 repetări\nMediu: 4 seturi × 10-15 repetări\nAvansat: 5 seturi × 12-15 repetări</string>
+        <string name="exercise_sets_unilateral_legs">Începător: 3 seturi × 8 pași / picior\nMediu: 4 seturi × 10 pași / picior\nAvansat: 4 seturi × 12-15 pași / picior</string>
+        <string name="exercise_sets_core">Începător: 3 seturi × 10-12 repetări\nMediu: 4 seturi × 12-15 repetări\nAvansat: 4 seturi × 15-20 repetări</string>
+        <string name="exercise_sets_plank">Începător: 3 runde × 20-30 secunde\nMediu: 4 runde × 40-60 secunde\nAvansat: 4-5 runde × 60+ secunde</string>
+        <string name="ex_incline_dumbbell_curl_desc">Stai pe o bancă înclinată, lasă brațele să atârne natural și ridică ganterele fără să miști coatele înainte.</string>
+        <string name="ex_cable_curl_desc">Stai drept în fața cablului, ține coatele aproape de corp și flexează brațele controlat până la contracția bicepsului.</string>
+        <string name="ex_overhead_dumbbell_extension_desc">Ține gantera deasupra capului, coboară controlat în spatele capului și întinde brațele fără să miști coatele excesiv.</string>
+        <string name="ex_close_grip_bench_press_desc">Întinde-te pe bancă, prinde bara mai îngust decât la împinsul clasic și împinge concentrându-te pe triceps.</string>
+        <string name="ex_skull_crushers_desc">Stai întins pe bancă, coboară bara sau ganterele spre frunte cu coatele stabile, apoi întinde brațele.</string>
+        <string name="ex_hanging_leg_raise_desc">Atârnă de bară, încordează abdomenul și ridică picioarele controlat fără balans.</string>
+
+        <string name="workout_plans_title">Planuri de antrenament</string>
+
+        <string name="plan_beginner_chest">Piept pentru începători</string>
+        <string name="plan_full_body_fat_burn">Ardere grăsimi full body</string>
+        <string name="plan_arms_builder">Antrenament pentru brațe</string>
+        <string name="plan_home_abs_15_min">Abdomen acasă 15 min</string>
+
+        <string name="level_beginner">Începător</string>
+        <string name="level_intermediate">Intermediar</string>
+
+        <string name="duration_15_min">15 min</string>
+        <string name="duration_20_min">20 min</string>
+        <string name="duration_25_min">25 min</string>
+
+        <string name="muscle_group_chest">Piept</string>
+        <string name="muscle_group_full_body">Tot corpul</string>
+        <string name="muscle_group_arms">Brațe</string>
+        <string name="muscle_group_abs">Abdomen</string>
+
+        <string name="goal_muscle_gain">Creștere masă musculară</string>
+        <string name="goal_weight_loss">Slăbire</string>
+        <string name="goal_core_strength">Forță core</string>
+
+        <string name="label_level">Nivel: %1$s</string>
+        <string name="label_duration">Durată: %1$s</string>
+        <string name="label_muscle_group">Grupă musculară: %1$s</string>
+        <string name="label_goal">Scop: %1$s</string>
+
+    <string name="workouts_this_week">Antrenamente săptămâna aceasta</string>
+    <string name="calories_burned">Calorii arse</string>
+    <string name="minutes_trained">Minute antrenate</string>
+    <string name="week_streak">Zile consecutive</string>
+
+    <string name="daily_motivation">Motivația zilei</string>
+    <string name="motivation_text">„Obiceiurile puternice creează rezultate puternice.”</string>
+
+    <string name="todays_workout">Antrenamentul de azi</string>
+    <string name="today_wednesday">Astăzi — Miercuri</string>
+    <string name="minutes_format">%1$d×%2$d-%3$d minute</string>
+
+        <string name="dashboard_title">Panou principal</string>
+
+        <string name="today_dynamic">Astăzi — %1$s</string>
+        <string name="active_recovery">Recuperare activă / Cardio ușor</string>
+        <string name="brisk_walk">Mers rapid sau jogging ușor</string>
+        <string name="workout_duration_format">%1$d×%2$d-%3$d minute</string>
+
+        <string name="default_zero">0</string>
+        <string name="default_one">1</string>
+
+        <!-- Motivation -->
+        <string name="motivation_1">Succesul începe cu autodisciplină.</string>
+        <string name="motivation_2">Consistența bate intensitatea.</string>
+        <string name="motivation_3">Împinge-te puțin mai mult azi.</string>
+        <string name="motivation_4">Obiceiurile puternice creează rezultate puternice.</string>
+        <string name="motivation_5">Corpul tău realizează ceea ce mintea crede.</string>
+
+        <string name="muscle_groups_title">Grupe musculare</string>
+        <string name="muscle_groups_subtitle">Învață despre fiecare mușchi și cum să îl antrenezi</string>
+
+        <string name="chest">Piept</string>
+        <string name="chest_desc">Pectoralii — Forță&#10;și volum</string>
+
+        <string name="biceps">Bicepși</string>
+        <string name="biceps_desc">Mușchiul vizibil —&#10;Vârf și lățime</string>
+
+        <string name="triceps">Tricepși</string>
+        <string name="triceps_desc">Mușchiul masei —&#10;2/3 din braț</string>
+
+        <string name="shoulders">Umeri</string>
+        <string name="shoulders_desc">Deltoizii — Lățime&#10;și forță</string>
+
+        <string name="back">Spate</string>
+        <string name="back_desc">Baza —&#10;Lățime și grosime</string>
+
+        <string name="legs">Picioare</string>
+        <string name="legs_desc">Puterea corpului —&#10;Forță și rezistență</string>
+
+        <string name="learn_more">Vezi mai mult ›</string>
+
+
+
+    <!-- UI hardcoded text moved from XML -->
+    <string name="ui_symbol_398942">💪</string>
+    <string name="ui_muscle">Mușchi</string>
+    <string name="ui_subtitle">Subtitlu</string>
+    <string name="ui_overview">PREZENTARE</string>
+    <string name="ui_what_it_does">CE FACE</string>
+    <string name="ui_why_it_matters">DE CE CONTEAZĂ</string>
+    <string name="ui_best_exercises">CELE MAI BUNE EXERCIȚII</string>
+    <string name="ui_beginner_tips">SFATURI PENTRU ÎNCEPĂTORI</string>
+    <string name="ui_common_mistakes">GREȘELI FRECVENTE</string>
+    <string name="ui_coming_soon">În curând</string>
+    <string name="ui_complete_your_profile">Completează-ți profilul</string>
+    <string name="ui_personalize_your_experience">Personalizează-ți experiența</string>
+    <string name="ui_name">Nume</string>
+    <string name="ui_age">Vârstă</string>
+    <string name="ui_height_cm">Înălțime (cm)</string>
+    <string name="ui_weight_kg">Greutate (kg)</string>
+    <string name="ui_today_s_workout">Today’s workout</string>
+    <string name="ui_personalized_workout_plan">Plan de antrenament personalizat</string>
+    <string name="ui_mark_as_completed">Marchează ca finalizat</string>
+    <string name="ui_fitai_coach">FitAI Coach</string>
+    <string name="ui_train_smarter_live_better">Antrenează-te mai inteligent. Trăiește mai bine.</string>
+    <string name="ui_your_statistics">Statisticile tale</string>
+    <string name="ui_weight_progress">Progres greutate</string>
+    <string name="ui_steps_progress">Progres pași</string>
+    <string name="ui_workout_progress">Progres antrenamente</string>
+    <string name="ui_active_days">Zile active</string>
+    <string name="ui_weekly_activity">Activitate săptămânală</string>
+    <string name="ui_weekly_chart">Grafic săptămânal</string>
+    <string name="ui_summary">Rezumat</string>
+    <string name="ui_summary_text">Text rezumat</string>
+    <string name="ui_choose_your_workout_section">Alege secțiunea de antrenament</string>
+    <string name="ui_exercise_library">Bibliotecă de exerciții</string>
+    <string name="ui_muscle_guide">Ghid muscular</string>
+    <string name="ui_choose_a_ready_made_plan_based_on_your_goal">Alege un plan gata făcut în funcție de obiectivul tău</string>
+    <string name="ui_ai">AI</string>
+    <string name="ui_coach_ai">Coach AI</string>
+    <string name="ui_online">Online</string>
+    <string name="ui_new_chat">Chat nou</string>
+    <string name="ui_ntreab_i_coach_ul">Întreabă-ți coach-ul...</string>
+    <string name="ui_symbol_949060">➤</string>
+    <string name="ui_select_the_equipment_you_have_access_to">Selectează echipamentul la care ai acces</string>
+    <string name="ui_no_equipment">Fără echipament</string>
+    <string name="ui_barbell">Bară</string>
+    <string name="ui_gym_machines">Aparate de sală</string>
+    <string name="ui_full_gym">Sală completă</string>
+    <string name="ui_save_equipment">Salvează echipamentul</string>
+    <string name="ui_barbell_bench_press">Împins cu bara la piept</string>
+    <string name="ui_exercise_details_technique_and_guidance">Detalii despre exercițiu, tehnică și recomandări</string>
+    <string name="ui_exercise_image_video">Imagine / video exercițiu</string>
+    <string name="ui_how_to_do_it">CUM SE EXECUTĂ</string>
+    <string name="ui_suggested_sets">SETURI RECOMANDATE</string>
+    <string name="ui_beginner_3_sets_x_10_12_reps_intermediate_4_s">Începător: 3 seturi x 10-12 repetări&amp;#10;Mediu: 4 seturi x 8-10 repetări&amp;#10;Avansat: 4-5 seturi x 6-10 repetări</string>
+    <string name="ui_chest_power_blast">ANTRENAMENT INTENS PIEPT</string>
+    <string name="ui_exercise_1_4">Exercișiul 1 / 4</string>
+    <string name="ui_00_00">00:00</string>
+    <string name="ui_chest">🏋 Chest</string>
+    <string name="ui_of_4_sets">DIN 4 SETURI</string>
+    <string name="ui_6_8">6-8</string>
+    <string name="ui_reps">REPETĂRI</string>
+    <string name="ui_90s">90s</string>
+    <string name="ui_rest">PAUZĂ</string>
+    <string name="ui_instructions">INSTRUCȚIUNI</string>
+    <string name="ui_lie_flat_on_bench_grip_barbell_slightly_wider">Întinde-te pe bancă. Prinde bara pușin mai larg decât umerii. Coboară bara spre mijlocul pieptului, apoi împinge exploziv.</string>
+    <string name="ui_form_tip_keep_shoulder_blades_pinched_togethe">💡 Form Tip: Keep shoulder blades pinched together. Feet flat on floor. Control the descent for 2-3 seconds.</string>
+    <string name="ui_set_complete_rest">✔  Set Complete → Rest</string>
+    <string name="ui_prev">⏮ Prev</string>
+    <string name="ui_next">Next ⏭</string>
+    <string name="ui_choose_your_main_training_objective">Alege obiectivul principal de antrenament</string>
+    <string name="ui_lose_weight">Slăbire</string>
+    <string name="ui_build_muscle">Masă musculară</string>
+    <string name="ui_maintain_fitness">Menținere</string>
+    <string name="ui_get_stronger">Forță</string>
+    <string name="ui_save_goals">Salvează obiectivele</string>
+    <string name="ui_set_your_personal_fitness_details">Setează detaliile tale fitness</string>
+    <string name="ui_gender">Sex</string>
+    <string name="ui_female">Feminin</string>
+    <string name="ui_male">Masculin</string>
+    <string name="ui_save_profile">Salvează profilul</string>
+    <string name="ui_ai_squat_form_check">Verificare AI pentru genuflexiuni</string>
+    <string name="ui_preg_tire">Pregătire...</string>
+    <string name="ui_unghi_genunchi">Unghi genunchi: -</string>
+    <string name="ui_symbol_316072">⌁</string>
+    <string name="ui_workouts_this_week">Antrenamente săptămâna aceasta</string>
+    <string name="ui_symbol_475493">◔</string>
+    <string name="ui_symbol_321721">◫</string>
+    <string name="ui_symbol_414491">↗</string>
+    <string name="ui_week_streak">Serie săptămânală</string>
+    <string name="ui_symbol_655375">✦</string>
+    <string name="ui_daily_motivation">MOTIVAȚIA ZILEI</string>
+    <string name="ui_success_starts_with_self_discipline">&amp;quot;Succesul începe cu autodisciplină.&amp;quot;</string>
+    <string name="ui_today_s_workout_2">ANTRENAMENTUL DE AZI</string>
+    <string name="ui_today_thursday">TODAY – THURSDAY</string>
+    <string name="ui_active_recovery_light_cardio">Recuperare activă / Cardio ușor</string>
+    <string name="ui_symbol_465532">›</string>
+    <string name="ui_brisk_walk_or_light_jog">Mers rapid sau jogging ușor</string>
+    <string name="ui_1_30_45_minutes">1×30-45 minutes</string>
+    <string name="ui_symbol_190210">📖</string>
+    <string name="ui_symbol_484087">🏋️</string>
+    <string name="ui_symbol_606206">💥</string>
+    <string name="ui_symbol_977397">🏆</string>
+    <string name="ui_symbol_81563">⬅️</string>
+    <string name="ui_symbol_146100">🦵</string>
+    <string name="ui_the_pectorals_power_and_size">The Pectorals — Power &amp;amp; Size</string>
+    <string name="ui_the_chest_is_made_up_of_two_main_muscles">Pieptul este format din doi mușchi principali...</string>
+    <string name="ui_what_it_does_2">◎  WHAT IT DOES</string>
+    <string name="ui_why_it_matters_2">☆  WHY IT MATTERS</string>
+    <string name="ui_best_exercises_2">⌁  BEST EXERCISES</string>
+    <string name="ui_beginner_tips_2">◉  BEGINNER TIPS</string>
+    <string name="ui_common_mistakes_2">!  GREȘELI FRECVENTE</string>
+    <string name="ui_related_workouts">ANTRENAMENTE SIMILARE</string>
+    <string name="ui_p">P</string>
+    <string name="ui_potinga_loredana">Potinga Loredana</string>
+    <string name="ui_loredana_pg03_gmail_com">loredana.pg03@gmail.com</string>
+    <string name="ui_0d">0z</string>
+    <string name="ui_symbol_35001">◎</string>
+    <string name="ui_symbol_311991">⚙</string>
+    <string name="ui_selecteaz_limba_aplica_iei">Selectează limba aplicației</string>
+    <string name="ui_stats">Statistici</string>
+    <string name="ui_train_smarter_explore_exercises_and_learn_you">Antrenează-te inteligent, explorează exerciții și cunoaște-ți corpul</string>
+    <string name="ui_ready_made_plans_for_beginner_fat_burn_muscle">Planuri gata făcute pentru Începători, slăbire, masă musculară, acasă sau la sală</string>
+    <string name="ui_generate_a_workout_based_on_your_goal_level_t">Generează un antrenament după obiectiv, nivel, timp și loc</string>
+    <string name="ui_browse_exercises_by_muscle_group_level_equipm">Explorează exerciții după grupă musculară, nivel, echipament și tip de antrenament</string>
+    <string name="ui_learn_what_each_muscle_group_does_why_it_matt">Află ce face fiecare grupă musculară, de ce contează și cum să o antrenezi mai bine</string>
+    <string name="ui_chest_power_blast_2">Antrenament intens piept</string>
+    <string name="ui_heavy_compound_movements_for_maximum_chest_th">Exercișii compuse grele pentru masă și forță la piept.</string>
+    <string name="ui_intermediate">Mediu</string>
+    <string name="ui_4_exercises">4 exerciții</string>
+    <string name="ui_target_muscles">MUȘCHI ȚINTĂ</string>
+    <string name="ui_exercises">EXERCIȚII</string>
+    <string name="ui_back">💪 Back</string>
+    <string name="ui_legs">🦵 Legs</string>
+    <string name="ui_shoulders">🏆 Shoulders</string>
+    <string name="ui_arms">🔥 Arms</string>
+    <string name="ui_core">⚡ Core</string>
+    <string name="ui_start_workout">▶  Start Workout</string>
+    <string name="ui_open_form_check">Deschide verificarea formei</string>
+    <string name="ui_workout_frequency">Frecvența antrenamentelor</string>
+    <string name="ui_select_how_many_days_you_train_each_week">Selectează câte zile te antrenezi pe săptămână</string>
+    <string name="ui_2_days_week">2 zile/săptămână</string>
+    <string name="ui_3_days_week">3 zile/săptămână</string>
+    <string name="ui_4_days_week">4 zile/săptămână</string>
+    <string name="ui_5_days_week">5 zile/săptămână</string>
+    <string name="ui_6_days_week">6 zile/săptămână</string>
+    <string name="ui_save_frequency">Salvează frecvența</string>
+    <string name="ui_ai_message">Mesaj AI</string>
+    <string name="ui_symbol_171216">⚡</string>
+    <string name="ui_salut_sunt_ai_coach_ul_t_u">Salut! Sunt AI Coach-ul tău.</string>
+    <string name="ui_mesaj_user">Mesaj utilizator</string>
+    <string name="ui_4_sets_6_8">4 sets × 6-8</string>
+    <string name="ui_90s_rest">90s pauză</string>
+    <string name="ui_description">Descriere</string>
+    <string name="ui_tip">💡 Tip: ...</string>
+    <string name="ui_tip_text">💡 Tip text</string>
+    <string name="ui_exercise">Exercișiu</string>
+    <string name="ui_beginner_chest">Piept pentru Începători</string>
+    <string name="ui_level_beginner">Nivel: Începător</string>
+    <string name="ui_duration_20_min">Durată: 20 min</string>
+    <string name="ui_muscle_group_chest">Grupă musculară: Piept</string>
+    <string name="ui_goal_muscle_gain">Obiectiv: Masă musculară</string>
+    <string name="ui_home">Acasă</string>
+    <string name="ui_profile">Profil</string>
+    <string name="training_place_home">Mă antrenez acasă</string>
+    <string name="training_place_gym">Mă antrenez la sală</string>
+    <string name="home_smart_generator_subtitle">Generează rapid un antrenament după profil, obiectiv și loc.</string>
+    <string name="workout_subtitle_weight_loss_home">Circuit pentru slăbire, fără echipament</string>
+    <string name="workout_subtitle_weight_loss_gym">Cardio + forță pentru slăbire la sală</string>
+    <string name="workout_subtitle_muscle_home">Forță acasă cu greutatea corpului</string>
+    <string name="workout_subtitle_muscle_gym">Masă musculară cu exerciții de bază</string>
+    <string name="workout_subtitle_maintenance_gym">Antrenament echilibrat pentru menținere</string>
+    <string name="workout_plan_subtitle_format">%1$s • %2$d min • aprox. %3$d kcal</string>
+    <string name="workout_ex_treadmill_intervals">Bandă: 8 runde de mers rapid/alergare ușoară</string>
+    <string name="workout_ex_leg_press">Presă pentru picioare: 3 seturi × 12 repetări</string>
+    <string name="workout_ex_lat_pulldown">Tracțiuni la helcometru: 3 seturi × 10 repetări</string>
+    <string name="workout_ex_machine_chest_press">Împins la aparat pentru piept: 3 seturi × 10 repetări</string>
+    <string name="workout_ex_bike_cooldown">Bicicletă ușoară: 8 minute revenire</string>
+    <string name="workout_ex_brisk_walk">Mers alert: 10 minute încălzire</string>
+    <string name="workout_ex_bodyweight_squats">Genuflexiuni cu greutatea corpului: 3 seturi × 15 repetări</string>
+    <string name="workout_ex_mountain_climbers">Mountain climbers: 3 seturi × 30 secunde</string>
+    <string name="workout_ex_glute_bridge">Pod pentru fesieri: 3 seturi × 15 repetări</string>
+    <string name="workout_ex_stretching">Stretching: 5 minute</string>
+    <string name="workout_ex_barbell_squat">Genuflexiuni cu bară: 4 seturi × 6-8 repetări</string>
+    <string name="workout_ex_bench_press">Împins la piept: 4 seturi × 6-8 repetări</string>
+    <string name="workout_ex_barbell_row">Ramat cu bară: 4 seturi × 8-10 repetări</string>
+    <string name="workout_ex_shoulder_press">Împins pentru umeri: 3 seturi × 8-10 repetări</string>
+    <string name="workout_ex_cable_triceps">Extensii triceps la cablu: 3 seturi × 12 repetări</string>
+    <string name="workout_ex_push_ups">Flotări: 4 seturi aproape de epuizare</string>
+    <string name="workout_ex_split_squats">Fandări bulgărești: 3 seturi × 10 repetări/picior</string>
+    <string name="workout_ex_backpack_rows">Ramat cu ghiozdan/gantere: 4 seturi × 12 repetări</string>
+    <string name="workout_ex_pike_push_ups">Flotări pike pentru umeri: 3 seturi × 8-12 repetări</string>
+    <string name="workout_ex_plank">Planșă: 3 runde × 45 secunde</string>
+    <string name="workout_ex_elliptical">Eliptică: 10 minute ritm moderat</string>
+    <string name="workout_ex_goblet_squat">Goblet squat: 3 seturi × 12 repetări</string>
+    <string name="workout_ex_seated_row">Ramat la cablu: 3 seturi × 12 repetări</string>
+    <string name="workout_ex_dumbbell_press">Împins cu gantere: 3 seturi × 10 repetări</string>
+    <string name="workout_ex_core_finisher">Core finisher: planșă + crunch, 3 runde</string>
+    <string name="workout_ex_warmup_mobility">Mobilitate ușoară: 5 minute</string>
+    <string name="login_required_for_progress">Trebuie să fii autentificat pentru a salva progresul.</string>
+    <string name="saving_workout_progress">Se salvează progresul...</string>
+    <string name="workout_saved_success">Antrenamentul a fost salvat. Progresul tău este actualizat.</string>
+    <string name="workout_save_failed">Nu am putut salva antrenamentul. Verifică internetul și încearcă din nou.</string>
+    <string name="goal_maintenance">Menținere</string>
+    <string name="coach_welcome_personalized">Salut! Sunt Coach-ul tău. Îți pot recomanda antrenamentul de azi, un plan pe 7 zile sau variante mai sigure dacă ai dureri.</string>
+    <string name="coach_general_profile_reply">După profilul tău, obiectivul este %1$s, nivelul este %2$s, iar modul ales este %3$s. Îți recomand să începi cu un antrenament moderat, să notezi ce finalizezi și să crești treptat volumul.</string>
+    <string name="coach_weight_loss_reply">Pentru slăbire, la nivel %1$s și modul %2$s, combină 25-40 minute cardio cu 3-4 exerciții de forță. Țintește un ritm pe care îl poți repeta de 3-5 ori pe săptămână.</string>
+    <string name="coach_muscle_gain_reply">Pentru masă musculară, la nivel %1$s și modul %2$s, pune accent pe exerciții de bază, 3-4 seturi/exercițiu și progres mic de la o săptămână la alta.</string>
+    <string name="coach_knee_pain_reply">Dacă ai durere la genunchi, evită săriturile, fandările adânci și genuflexiunile grele până trece durerea. Pentru %1$s, alege mers, bicicletă ușoară, pod pentru fesieri, ridicări laterale de picior și mobilitate. Dacă durerea persistă sau e ascuțită, oprește antrenamentul și cere sfatul unui specialist.</string>
+    <string name="coach_today_weight_loss">Azi, pentru slăbire, nivel %1$s și modul %2$s: fă 10 minute încălzire, 3 runde de genuflexiuni, flotări adaptate, mountain climbers și planșă, apoi 10-15 minute cardio ușor.</string>
+    <string name="coach_today_muscle_gain">Azi, pentru masă musculară, nivel %1$s și modul %2$s: alege 4 exerciții mari, lucrează 3-4 seturi fiecare și păstrează 1-2 repetări în rezervă. Notează greutățile sau repetările ca să poți progresa.</string>
+    <string name="coach_today_maintenance">Azi, pentru menținere, nivel %1$s și modul %2$s: fă 5 minute încălzire, 25-35 minute full body și 5 minute stretching. Scopul este consistența, nu epuizarea.</string>
+    <string name="coach_plan_7_days_weight_loss">Plan 7 zile pentru slăbire, nivel %1$s, modul %2$s:\nZiua 1: full body + cardio ușor\nZiua 2: mers alert 30 min\nZiua 3: picioare + core\nZiua 4: pauză activă\nZiua 5: full body circuit\nZiua 6: cardio moderat\nZiua 7: stretching și recuperare</string>
+    <string name="coach_plan_7_days_muscle_gain">Plan 7 zile pentru masă musculară, nivel %1$s, modul %2$s:\nZiua 1: piept + triceps\nZiua 2: spate + biceps\nZiua 3: pauză activă\nZiua 4: picioare\nZiua 5: umeri + core\nZiua 6: full body ușor\nZiua 7: recuperare</string>
+    <string name="coach_plan_7_days_maintenance">Plan 7 zile pentru menținere, nivel %1$s, modul %2$s:\nZiua 1: full body\nZiua 2: cardio ușor\nZiua 3: mobilitate + core\nZiua 4: pauză\nZiua 5: full body\nZiua 6: plimbare lungă\nZiua 7: stretching</string>
+    <string name="daily_challenge_label">PROVOCAREA ZILEI</string>
+    <string name="daily_challenge_image">Imagine pentru provocarea zilei</string>
+    <string name="daily_challenge_title_placeholder">Provocare rapidă</string>
+    <string name="daily_challenge_description_placeholder">Pornește timerul și finalizează exercițiul pentru XP și progres.</string>
+    <string name="challenge_timer_placeholder">01:00</string>
+    <string name="challenge_timer_format">%1$02d:%2$02d</string>
+    <string name="challenge_ready_status">Pregătit. Pornește când ești gata.</string>
+    <string name="challenge_running_status">Timer pornit. Ține ritmul!</string>
+    <string name="challenge_paused_status">Pauză activă. Reia când ești pregătit.</string>
+    <string name="challenge_completed_status">Provocarea de azi este completată.</string>
+    <string name="challenge_saving_status">Se salvează provocarea...</string>
+    <string name="challenge_start">Start</string>
+    <string name="challenge_pause">Pauză</string>
+    <string name="challenge_stop">Stop</string>
+    <string name="challenge_plank_title">Planșă pentru core</string>
+    <string name="challenge_plank_description">Ține planșa 60 de secunde. Abdomenul încordat, spatele drept, respirație controlată.</string>
+    <string name="challenge_squats_title">Genuflexiuni controlate</string>
+    <string name="challenge_squats_description">Lucrează 90 de secunde în ritm stabil. Coboară controlat și împinge prin călcâie.</string>
+    <string name="challenge_jumping_jacks_title">Jumping jacks cardio</string>
+    <string name="challenge_jumping_jacks_description">Fă 2 minute de jumping jacks. Ține ritmul moderat și aterizează ușor.</string>
+    <string name="challenge_completed_toast">Bravo! Provocarea zilei a fost salvată.</string>
+    <string name="challenge_save_failed">Nu am putut salva provocarea. Verifică internetul și încearcă din nou.</string>
+    <string name="profile_streak_days_format">%1$dz</string>
+    <string name="home_dashboard_title">Home</string>
+    <string name="home_dashboard_subtitle">Monitorizeaza-ti activitatea zilnica intr-un singur loc.</string>
+    <string name="home_today_activity">Activitatea de azi</string>
+    <string name="home_goal_placeholder">Obiectiv zilnic: 10,000 pasi</string>
+    <string name="home_progress_label">progres</string>
+    <string name="home_goal_summary_placeholder">Mai ai 3,158 pasi pana la obiectiv.</string>
+    <string name="home_distance">Distanta estimata</string>
+    <string name="home_distance_caption_placeholder">Ritm bun pentru o zi activa</string>
+    <string name="home_calories">Calorii arse</string>
+    <string name="home_calories_caption_placeholder">Estimare bazata pe mers</string>
+    <string name="home_active_time">Timp activ</string>
+    <string name="home_active_minutes_caption_placeholder">miscare constanta azi</string>
+    <string name="home_insight_title">Insight</string>
+    <string name="home_insight_placeholder">Mai ai putin pana la obiectivul zilnic.</string>
+    <string name="home_open_generator">Deschide generatorul</string>
+    <string name="home_goal_format">Obiectiv zilnic: %1$s pasi</string>
+    <string name="home_percent_format">%1$d%%</string>
+    <string name="home_goal_remaining_format">Mai ai %1$s pasi pana la obiectivul zilnic.</string>
+    <string name="home_goal_completed">Obiectivul zilnic este atins. Continua tot asa.</string>
+    <string name="home_distance_value_format">%1$s km</string>
+    <string name="home_distance_caption">Estimare bazata pe pasii de azi</string>
+    <string name="home_calories_value_format">%1$d kcal</string>
+    <string name="home_calories_caption">Consum estimat pentru activitatea curenta</string>
+    <string name="home_active_minutes_value_format">%1$d min</string>
+    <string name="home_active_minutes_caption">miscare activa</string>
+    <string name="home_insight_goal_reached">Ti-ai atins obiectivul zilnic. Un scurt walk seara ar fi un bonus excelent.</string>
+    <string name="home_insight_almost_there">Mai ai doar %1$s pasi pana la obiectivul zilnic.</string>
+    <string name="home_insight_below_average">Ai facut mai putini pasi decat media ta. Inca un walk scurt te poate aduce mai aproape.</string>
+    <string name="home_insight_great_pace">Esti peste ritmul obisnuit. Pastreaza acelasi tempo si termini ziua foarte bine.</string>
+    <string name="home_steps_loading">Se incarca pasii de azi...</string>
+    <string name="home_steps_permission_required">Permite Activity Recognition pentru a masura pasii reali.</string>
+    <string name="home_steps_sensor_unavailable">Acest dispozitiv nu are senzor de pasi disponibil.</string>
+    <string name="daily_step_goal_title">Obiectiv zilnic de pasi</string>
+    <string name="daily_step_goal_default_summary">Alege cate pasi vrei sa faci zilnic.</string>
+    <string name="daily_step_goal_value_format">%1$,d pasi pe zi</string>
+    <string name="daily_step_goal_dialog_title">Schimba obiectivul zilnic</string>
+    <string name="daily_step_goal_dialog_message">Introdu manual numarul de pasi dorit pentru fiecare zi.</string>
+    <string name="daily_step_goal_dialog_hint">Ex: 8000</string>
+    <string name="daily_step_goal_invalid">Alege o valoare intre 1000 si 50000 de pasi.</string>
+    <string name="daily_step_goal_saved">Obiectivul zilnic a fost salvat.</string>
+</resources>

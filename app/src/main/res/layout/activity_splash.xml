@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#040B18">
+
+    <ImageView
+        android:id="@+id/imgSplashArt"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:adjustViewBounds="true"
+        android:contentDescription="@string/ui_fitai_coach"
+        android:scaleType="centerCrop"
+        android:src="@drawable/fitai_splash_art" />
+
+</FrameLayout>
